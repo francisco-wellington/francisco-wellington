@@ -1,7 +1,8 @@
 # Francisco Wellington da Silva Costa
 
 **Analista de Infraestrutura e Cloud Support — infraestrutura que desenvolve**
-Teresina/PI · [LinkedIn](https://www.linkedin.com/in/francisco-wellington/)
+
+[LinkedIn](https://www.linkedin.com/in/francisco-wellington/)
 
 Atuo com suporte e infraestrutura em ambientes corporativos e construo as ferramentas que a operação precisa: plataformas internas de chamados, dashboards de SLA, inventário de ativos e automação.
 

@@ -1,9 +1,3 @@
-<div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=640&lines=Francisco+Wellington;Infraestrutura+que+desenvolve;Cloud+Support+%7C+DevOps+em+transi%C3%A7%C3%A3o;Linux+%E2%80%A2+AWS+%E2%80%A2+Docker+%E2%80%A2+Monitoramento)](https://git.io/typing-svg)
-
-</div>
-
 # Francisco Wellington da Silva Costa
 
 **Analista de Infraestrutura e Cloud Support — infraestrutura que desenvolve**

@@ -1,8 +1,7 @@
 # Francisco Wellington da Silva Costa
 
 **Analista de Infraestrutura e Cloud Support — infraestrutura que desenvolve**
-
-[LinkedIn](https://www.linkedin.com/in/francisco-wellington/)
+Teresina/PI · [LinkedIn](https://www.linkedin.com/in/francisco-wellington/)
 
 Atuo com suporte e infraestrutura em ambientes corporativos e construo as ferramentas que a operação precisa: plataformas internas de chamados, dashboards de SLA, inventário de ativos e automação.
 
@@ -20,7 +19,7 @@ Atuo com suporte e infraestrutura em ambientes corporativos e construo as ferram
 | Observabilidade | [Ping Monitor](https://github.com/francisco-wellington/ping-monitor-api-devops) — hosts com Docker Compose, Prometheus, Grafana e CI/CD no GitHub Actions |
 | ITSM | [GLPI com Docker](https://github.com/francisco-wellington/glpi-docker) — ambiente containerizado para estudo e automação |
 | Cloud / IaC | [Lab de IaC](https://github.com/francisco-wellington/lab1-iac) — Terraform com módulos, variáveis e outputs |
-| Desenvolvimento | Plataformas internas em React/TypeScript e app Android em Kotlin (RotaSmart) |
+| Desenvolvimento | [Case: plataforma interna de chamados e inventário](https://github.com/francisco-wellington/case-plataforma-interna) e app Android em Kotlin (RotaSmart) |
 
 ## Stack
 
@@ -33,8 +32,8 @@ Atuo com suporte e infraestrutura em ambientes corporativos e construo as ferram
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=francisco-wellington&show_icons=true&count_private=true&hide_border=true&title_color=2f81f7&icon_color=2f81f7&text_color=c9d1d9&bg_color=0d1117" alt="Estatísticas do GitHub de Francisco Wellington" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=francisco-wellington&layout=compact&hide_border=true&title_color=2f81f7&text_color=c9d1d9&bg_color=0d1117" alt="Linguagens mais usadas por Francisco Wellington" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=francisco-wellington&theme=github_dark" alt="Estatísticas do GitHub de Francisco Wellington" />
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=francisco-wellington&theme=github_dark" alt="Repositórios por linguagem de Francisco Wellington" />
 
 [![Sequência de contribuições](https://streak-stats.demolab.com?user=francisco-wellington&hide_border=true&background=0D1117&ring=2F81F7&fire=2F81F7&currStreakLabel=2F81F7)](https://git.io/streak-stats)
 
